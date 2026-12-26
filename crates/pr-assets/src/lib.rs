@@ -6,6 +6,12 @@
 //! neighbours, folded so small misses of either sign are small numbers, split
 //! into low-byte and high-byte planes, then deflated.
 
+#![forbid(unsafe_code)]
+#![cfg_attr(
+    not(test),
+    deny(clippy::unwrap_used, clippy::expect_used, clippy::panic)
+)]
+
 use std::fmt;
 
 use miniz_oxide::deflate::compress_to_vec;

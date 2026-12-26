@@ -19,3 +19,6 @@ eframe = { version = "0.38", default-features = false, features = [
 ] }
 pr-app = { path = "../pr-app" }
 pr-assets = { path = "../pr-assets" }
+
+[lints]
+workspace = true

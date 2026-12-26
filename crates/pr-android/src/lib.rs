@@ -4,6 +4,8 @@
 //! Only compiles active code on `target_os = "android"`; non-Android workspace
 //! checks stay instant and zero-overhead.
 
+#![deny(clippy::undocumented_unsafe_blocks)]
+
 #[cfg(target_os = "android")]
 mod android_impl {
     use std::collections::BTreeSet;

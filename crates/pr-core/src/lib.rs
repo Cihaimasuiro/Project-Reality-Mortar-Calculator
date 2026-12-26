@@ -3,6 +3,12 @@
 //!
 //! No UI or filesystem dependencies, so every front end can share it.
 
+#![forbid(unsafe_code)]
+#![cfg_attr(
+    not(test),
+    deny(clippy::unwrap_used, clippy::expect_used, clippy::panic)
+)]
+
 pub mod ballistics;
 pub mod dod;
 pub mod grid;

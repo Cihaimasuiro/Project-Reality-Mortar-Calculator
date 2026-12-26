@@ -19,6 +19,12 @@ version = "2.3.0"
 edition = "2021"
 license = "MIT"
 
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
 # Keep debug/test builds fast and light; apply full size optimizations only in release.
 [profile.release]
 opt-level = "z"

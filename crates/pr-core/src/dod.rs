@@ -381,10 +381,8 @@ pub fn clean_polygon(points: &[Vec2]) -> Vec<Vec2> {
             cleaned.push(pt);
         }
     }
-    while cleaned.len() >= 2 {
-        let first = cleaned[0];
-        let last = *cleaned.last().unwrap();
-        if (first.x - last.x).hypot(first.y - last.y) < 1e-4 {
+    while let (Some(&first), Some(&last)) = (cleaned.first(), cleaned.last()) {
+        if cleaned.len() >= 2 && (first.x - last.x).hypot(first.y - last.y) < 1e-4 {
             cleaned.pop();
         } else {
             break;

@@ -1,5 +1,6 @@
 //! Program entry (native desktop and `wasm32` browser PWA).
 
+#![forbid(unsafe_code)]
 // No console window behind the app on Windows release builds.
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 

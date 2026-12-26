@@ -3,6 +3,8 @@
 //! Everything that is not drawing lives in the public modules, so it can be
 //! tested without a window.
 
+#![forbid(unsafe_code)]
+
 pub mod app;
 pub mod arsenal;
 pub mod canvas;

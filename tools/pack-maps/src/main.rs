@@ -11,6 +11,8 @@
 //! The WebP encoder is C (libwebp), so building this tool needs a C compiler.
 //! The calculator itself does not.
 
+#![forbid(unsafe_code)]
+
 use std::error::Error;
 use std::fs::{self, File};
 use std::io::{BufReader, Read};
